@@ -35,7 +35,7 @@
       "live": true,
       "failures": 0,
       "image": "assets/img/work/auto/campusapp.jpg",
-      "screenshotAt": "2026-10-03"
+      "screenshotAt": "2026-12-02"
     },
     "capecoastmall.inbitfirm.org": {
       "firstSeen": "2026-09-16",
@@ -45,7 +45,7 @@
     "exams.inbitfirm.org": {
       "firstSeen": "2026-09-19",
       "live": false,
-      "failures": 208,
+      "failures": 209,
       "title": "Google",
       "description": "Search the world",
       "category": "software",
@@ -66,7 +66,7 @@
       "description": "Live system at foodapp.inbitfirm.org.",
       "category": "software",
       "image": "assets/img/work/auto/foodapp.jpg",
-      "screenshotAt": "2026-10-03"
+      "screenshotAt": "2026-12-02"
     },
     "inbitfirm.org": {
       "firstSeen": "2026-09-16",
@@ -83,7 +83,7 @@
       "live": true,
       "failures": 0,
       "image": "assets/img/work/auto/inbvoting.jpg",
-      "screenshotAt": "2026-10-03"
+      "screenshotAt": "2026-12-02"
     },
     "maxtezz.inbitfirm.org": {
       "firstSeen": "2026-10-23",
@@ -100,7 +100,7 @@
       "live": true,
       "failures": 0,
       "image": "assets/img/work/auto/pos.jpg",
-      "screenshotAt": "2026-10-03"
+      "screenshotAt": "2026-12-02"
     },
     "restaurant.inbitfirm.org": {
       "firstSeen": "2026-11-15",
@@ -127,7 +127,7 @@
       "live": true,
       "failures": 0,
       "image": "assets/img/work/auto/shs.jpg",
-      "screenshotAt": "2026-10-03"
+      "screenshotAt": "2026-12-02"
     },
     "task.inbitfirm.org": {
       "firstSeen": "2026-09-16",
@@ -139,7 +139,7 @@
       "live": true,
       "failures": 0,
       "image": "assets/img/work/auto/universitychat.jpg",
-      "screenshotAt": "2026-10-03"
+      "screenshotAt": "2026-12-02"
     },
     "voltaborborbor.inbitfirm.org": {
       "firstSeen": "2026-10-20",
