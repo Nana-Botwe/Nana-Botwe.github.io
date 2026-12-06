@@ -45,7 +45,7 @@
     "exams.inbitfirm.org": {
       "firstSeen": "2026-09-19",
       "live": false,
-      "failures": 214,
+      "failures": 215,
       "title": "Google",
       "description": "Search the world",
       "category": "software",
@@ -121,6 +121,16 @@
       "category": "software",
       "image": "assets/img/work/auto/restpos.jpg",
       "screenshotAt": "2026-10-26"
+    },
+    "school.inbitfirm.org": {
+      "firstSeen": "2026-12-06",
+      "live": true,
+      "failures": 0,
+      "title": "INB School System",
+      "description": "School management software for schools in Ghana: fees with Student ID, parent portal, attendance, results, finance and admin dashboard. Try 1 term free.",
+      "category": "software",
+      "image": "assets/img/work/auto/school.jpg",
+      "screenshotAt": "2026-12-06"
     },
     "shs.inbitfirm.org": {
       "firstSeen": "2026-10-03",
