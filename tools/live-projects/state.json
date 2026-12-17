@@ -3,49 +3,55 @@
     "afridaimport.inbitfirm.org": {
       "firstSeen": "2026-09-16",
       "live": true,
-      "failures": 0
+      "failures": 1,
+      "lastError": "page has almost no content"
     },
     "automobile.inbitfirm.org": {
       "firstSeen": "2026-11-15",
       "live": true,
-      "failures": 0,
+      "failures": 1,
       "title": "AutoFlow Motors",
       "description": "Browse quality cars for sale and rent, and book a professional car wash online with live bay availability.",
       "category": "software",
       "image": "assets/img/work/auto/automobile.jpg",
-      "screenshotAt": "2026-11-15"
+      "screenshotAt": "2026-11-15",
+      "lastError": "page has almost no content"
     },
     "ba.inbitfirm.org": {
       "firstSeen": "2026-09-16",
       "live": true,
-      "failures": 0
+      "failures": 1,
+      "lastError": "page has almost no content"
     },
     "blogsite.inbitfirm.org": {
       "firstSeen": "2026-11-16",
       "live": true,
-      "failures": 0,
+      "failures": 1,
       "title": "INB Blogsite",
       "description": "News, ideas and stories worth sharing",
       "category": "software",
       "image": "assets/img/work/auto/blogsite.jpg",
-      "screenshotAt": "2026-11-16"
+      "screenshotAt": "2026-11-16",
+      "lastError": "page has almost no content"
     },
     "campusapp.inbitfirm.org": {
       "firstSeen": "2026-10-03",
       "live": true,
-      "failures": 0,
+      "failures": 1,
       "image": "assets/img/work/auto/campusapp.jpg",
-      "screenshotAt": "2026-12-02"
+      "screenshotAt": "2026-12-02",
+      "lastError": "page has almost no content"
     },
     "capecoastmall.inbitfirm.org": {
       "firstSeen": "2026-09-16",
       "live": true,
-      "failures": 0
+      "failures": 1,
+      "lastError": "page has almost no content"
     },
     "exams.inbitfirm.org": {
       "firstSeen": "2026-09-19",
       "live": false,
-      "failures": 231,
+      "failures": 232,
       "title": "Google",
       "description": "Search the world",
       "category": "software",
@@ -56,120 +62,135 @@
     "filesystem.inbitfirm.org": {
       "firstSeen": "2026-09-16",
       "live": true,
-      "failures": 0
+      "failures": 1,
+      "lastError": "page has almost no content"
     },
     "foodapp.inbitfirm.org": {
       "firstSeen": "2026-09-30",
       "live": true,
-      "failures": 0,
+      "failures": 1,
       "title": "Foodapp",
       "description": "Live system at foodapp.inbitfirm.org.",
       "category": "software",
       "image": "assets/img/work/auto/foodapp.jpg",
-      "screenshotAt": "2026-12-02"
+      "screenshotAt": "2026-12-02",
+      "lastError": "page has almost no content"
     },
     "inbitfirm.org": {
       "firstSeen": "2026-09-16",
       "live": true,
-      "failures": 0
+      "failures": 1,
+      "lastError": "page has almost no content"
     },
     "inbschool.inbitfirm.org": {
       "firstSeen": "2026-09-16",
       "live": true,
-      "failures": 0
+      "failures": 1,
+      "lastError": "page has almost no content"
     },
     "inbvoting.inbitfirm.org": {
       "firstSeen": "2026-10-03",
       "live": true,
-      "failures": 0,
+      "failures": 1,
       "image": "assets/img/work/auto/inbvoting.jpg",
-      "screenshotAt": "2026-12-02"
+      "screenshotAt": "2026-12-02",
+      "lastError": "page has almost no content"
     },
     "maxtezz.inbitfirm.org": {
       "firstSeen": "2026-10-23",
       "live": true,
-      "failures": 0,
+      "failures": 1,
       "title": "Mcsteeze Lounge & Restaurant",
       "description": "Jollof, grills, soups and local favourites, cooked fresh every day. Dine in, take away, order ahead or book a table.",
       "category": "software",
       "image": "assets/img/work/auto/maxtezz.jpg",
-      "screenshotAt": "2026-10-23"
+      "screenshotAt": "2026-10-23",
+      "lastError": "page has almost no content"
     },
     "nimdee.inbitfirm.org": {
       "firstSeen": "2026-12-09",
       "live": true,
-      "failures": 0,
+      "failures": 1,
       "title": "Nimdee",
       "description": "Your all-in-one online learning platform. Learn anywhere at your own pace, from expert instructors, and earn certificates anyone can verify.",
       "category": "software",
       "image": "assets/img/work/auto/nimdee.jpg",
-      "screenshotAt": "2026-12-09"
+      "screenshotAt": "2026-12-09",
+      "lastError": "page has almost no content"
     },
     "pos.inbitfirm.org": {
       "firstSeen": "2026-10-03",
       "live": true,
-      "failures": 0,
+      "failures": 1,
       "image": "assets/img/work/auto/pos.jpg",
-      "screenshotAt": "2026-12-02"
+      "screenshotAt": "2026-12-02",
+      "lastError": "page has almost no content"
     },
     "restaurant.inbitfirm.org": {
       "firstSeen": "2026-11-15",
       "live": true,
-      "failures": 0,
+      "failures": 1,
       "title": "Restaurant Food",
       "description": "Jollof, grills, soups and local favourites, cooked fresh every day. Dine in, take away, order ahead or book a table.",
       "category": "software",
       "image": "assets/img/work/auto/restaurant.jpg",
-      "screenshotAt": "2026-11-15"
+      "screenshotAt": "2026-11-15",
+      "lastError": "page has almost no content"
     },
     "restpos.inbitfirm.org": {
       "firstSeen": "2026-10-26",
       "live": true,
-      "failures": 0,
+      "failures": 1,
       "title": "Macstezz Food",
       "description": "Jollof, grills, soups and local favourites, cooked fresh every day. Dine in, take away, order ahead or book a table.",
       "category": "software",
       "image": "assets/img/work/auto/restpos.jpg",
-      "screenshotAt": "2026-10-26"
+      "screenshotAt": "2026-10-26",
+      "lastError": "page has almost no content"
     },
     "school.inbitfirm.org": {
       "firstSeen": "2026-12-06",
       "live": true,
-      "failures": 0,
+      "failures": 1,
       "title": "INB School System",
       "description": "School management software for schools in Ghana: fees with Student ID, parent portal, attendance, results, finance and admin dashboard. Try 1 term free.",
       "category": "software",
       "image": "assets/img/work/auto/school.jpg",
-      "screenshotAt": "2026-12-06"
+      "screenshotAt": "2026-12-06",
+      "lastError": "page has almost no content"
     },
     "shs.inbitfirm.org": {
       "firstSeen": "2026-10-03",
       "live": true,
-      "failures": 0,
+      "failures": 1,
       "image": "assets/img/work/auto/shs.jpg",
-      "screenshotAt": "2026-12-02"
+      "screenshotAt": "2026-12-02",
+      "lastError": "page has almost no content"
     },
     "task.inbitfirm.org": {
       "firstSeen": "2026-09-16",
       "live": true,
-      "failures": 0
+      "failures": 1,
+      "lastError": "page has almost no content"
     },
     "universitychat.inbitfirm.org": {
       "firstSeen": "2026-10-03",
       "live": true,
-      "failures": 0,
+      "failures": 1,
       "image": "assets/img/work/auto/universitychat.jpg",
-      "screenshotAt": "2026-12-02"
+      "screenshotAt": "2026-12-02",
+      "lastError": "page has almost no content"
     },
     "voltaborborbor.inbitfirm.org": {
       "firstSeen": "2026-10-20",
       "live": true,
-      "failures": 0,
+      "failures": 1,
       "title": "Volta Borborbor Festival 2026",
       "description": "The Volta Borborbor Festival 2026 — celebrating Ghanaian heritage through Borborbor dance, music, and culture. 21 September to 30 October 2026.",
       "category": "software",
       "image": "assets/img/work/auto/voltaborborbor.jpg",
-      "screenshotAt": "2026-10-20"
+      "screenshotAt": "2026-10-20",
+      "lastError": "page has almost no content"
     }
   }
 }
