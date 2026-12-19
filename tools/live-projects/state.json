@@ -44,14 +44,13 @@
     },
     "exams.inbitfirm.org": {
       "firstSeen": "2026-09-19",
-      "live": false,
-      "failures": 235,
-      "title": "Google",
-      "description": "Search the world",
+      "live": true,
+      "failures": 0,
+      "title": "Exam Portal",
+      "description": "Online assessment platform for timed exams, question management and results, with separate student and staff sign-in.",
       "category": "software",
       "image": "assets/img/work/auto/exams.jpg",
-      "screenshotAt": "2026-09-19",
-      "lastError": "page has almost no content"
+      "screenshotAt": "2026-12-18"
     },
     "filesystem.inbitfirm.org": {
       "firstSeen": "2026-09-16",

@@ -1624,6 +1624,65 @@ strong { font-weight: 700; }
 }
 .shot-link:hover { text-decoration: underline; }
 
+/* Artwork previews for projects without a published public site */
+.preview-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+}
+.preview-card {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: var(--surface);
+  transition: transform .3s, box-shadow .3s, border-color .3s;
+}
+.preview-card:hover { transform: translateY(-4px); border-color: var(--line-strong); box-shadow: var(--shadow-lg); }
+.preview-art {
+  position: relative;
+  overflow: hidden;
+  border-bottom: 1px solid var(--line);
+}
+.preview-art img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  transition: transform .6s ease;
+}
+.preview-card:hover .preview-art img { transform: scale(1.04); }
+.preview-badge {
+  position: absolute;
+  left: 12px;
+  top: 12px;
+  padding: .28rem .7rem;
+  border: 1px solid rgba(255, 255, 255, .18);
+  border-radius: 999px;
+  background: rgba(7, 17, 13, .82);
+  color: #fde68a;
+  font-size: .7rem;
+  font-weight: 700;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+.preview-card figcaption {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: .3rem;
+  padding: 1.1rem 1.25rem 1.25rem;
+}
+.preview-card figcaption strong {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 600;
+  line-height: 1.25;
+}
+.preview-note { max-width: 70ch; margin: -0.5rem 0 1.5rem; color: var(--ink-2); font-size: .9rem; }
+
 /* ---------- Education ---------- */
 .edu-grid {
   display: grid;
@@ -2124,6 +2183,7 @@ dialog::backdrop {
   .value-grid,
   .project-grid,
   .gallery,
+  .preview-grid,
   .edu-grid { grid-template-columns: 1fr; }
   .btn-row .btn { flex: 1 1 auto; }
   .gallery { grid-template-columns: 1fr; }
