@@ -128,15 +128,6 @@
       "description": "My IT company's site, with services, a projects portfolio, a blog, quote requests, live chat and built-in translation, running behind strict security headers.",
       "image": "assets/img/work/inb-it-firm-website.jpg",
       "alt": "INB IT Firm company website homepage"
-    },
-    "exams.inbitfirm.org": {
-      "order": 14,
-      "title": "Exam Portal",
-      "kicker": "Education · Online assessment",
-      "category": "software",
-      "description": "Online assessment platform for timed exams, question management and results, with separate student and staff sign-in.",
-      "image": "assets/img/work/auto/exams.jpg",
-      "alt": "Exam Portal student sign-in page"
     }
   },
   "archive": [

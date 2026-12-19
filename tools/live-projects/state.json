@@ -44,13 +44,14 @@
     },
     "exams.inbitfirm.org": {
       "firstSeen": "2026-09-19",
-      "live": true,
-      "failures": 0,
-      "title": "Exam Portal",
-      "description": "Online assessment platform for timed exams, question management and results, with separate student and staff sign-in.",
+      "live": false,
+      "failures": 237,
+      "title": "Google",
+      "description": "Search the world",
       "category": "software",
       "image": "assets/img/work/auto/exams.jpg",
-      "screenshotAt": "2026-12-18"
+      "screenshotAt": "2026-09-19",
+      "lastError": "page has almost no content"
     },
     "filesystem.inbitfirm.org": {
       "firstSeen": "2026-09-16",
@@ -168,7 +169,7 @@
       "description": "The Volta Borborbor Festival 2026 — celebrating Ghanaian heritage through Borborbor dance, music, and culture. 21 September to 30 October 2026.",
       "category": "software",
       "image": "assets/img/work/auto/voltaborborbor.jpg",
-      "screenshotAt": "2026-10-20"
+      "screenshotAt": "2026-12-19"
     }
   }
 }
