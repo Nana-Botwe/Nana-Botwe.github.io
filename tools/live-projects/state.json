@@ -45,7 +45,7 @@
     "exams.inbitfirm.org": {
       "firstSeen": "2026-09-19",
       "live": false,
-      "failures": 253,
+      "failures": 254,
       "title": "Google",
       "description": "Search the world",
       "category": "software",
